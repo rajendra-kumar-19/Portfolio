@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/styles.min.css" />
+    <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg" />
+
+    <!-- Primary Meta Tags -->
+    <title>Rajendra Kumar Sahu | About Me</title>
+    <meta
+      name="Keywords"
+      content="content="Rajendra Kumar Sahu, Data Scientist, Video Editor, AI Developer, Machine Learning, Python, ReactJS, TypeScript, Full-Stack Developer, Data Analytics, Portfolio, Web Developer, Creative Editor, Motion Graphics, UI/UX, AI Applications"
+    />
+    <meta
+      name="description"
+      content=" Rajendra Kumar Sahu is a Data Scientist and Creative Developer specializing in Machine Learning, AI-powered applications, modern web development, and cinematic video editing."
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="github" />
+    <meta property="og:url" content="https://github.com/rajendra-kumar-19" />
+    <meta
+      property="og:title"
+      content="Rajendra Kumar Sahu | Data Scientist and Video Editor"
+    />
+    <meta
+      property="og:description"
+      content=" Rajendra Kumar Sahu is a passionate Data Scientist and Creative Developer specializing in Machine Learning, modern web technologies, and cinematic video editing.."
+    />
+    <meta property="og:image" content="/assets/img/Raja.png" />
+
+  </head>
+
+  <body>
+    <div class="cursor-effect"></div>
+    <a href="../index.html" class="logo">
+      <img src="../assets/img/favicon.svg" alt="" />
+    </a>
+
+    <section class="more-about">
+      <div class="container">
+        <div class="section-title">
+          <h2>Rajendra Kumar <span>Sahu </span>.</h2>
+        </div>
+        <div class="more-about-content">
+          <div class="more-about-img">
+            <img src="../assets/img/Raja.png" alt="" />
+          </div>
+          <div class="more-about-text">
+            <p
+              >Data Scientist and Creative Video Editor based in India, focused on
+               building AI-powered applications, modern web experiences, and cinematic
+               digital content for modern platforms.</p
+            >
+            <br />
+            <p>
+              Beyond coding and analytics, I’m passionate about cinematic video editing,
+               anime edits, motion graphics, and creating visually engaging digital experiences.</p
+            >
+            <br />
+            <p
+              >In my spare time,I enjoy 
+              <a
+                href="https://steamcommunity.com/profiles/76561199642236380/"
+                target="_blank
+              "
+                >playing </a
+              >
+              video games, exploring new AI technologies, and creating cinematic video edits and digital content.
+              </p
+            >
+
+            <h3>Skills</h3>
+            <div class="skills">
+              <div class="skill-item">Data Science</div>
+              <div class="skill-item">Python</div>
+              <div class="skill-item">ReactJS</div>
+              <div class="skill-item">NextJS</div>
+              <div class="skill-item">Javascript</div>
+              <div class="skill-item">Typescript</div>
+              <div class="skill-item">TailwindCSS</div>
+              <div class="skill-item">Pandas</div>
+              <div class="skill-item">NumPy</div>
+              <div class="skill-item">Git/Github</div>
+              <div class="skill-item">vite</div>
+              <div class="skill-item">After Effects</div>
+              <div class="skill-item">Motion Graphics</div>
+              <div class="skill-item">Topaz AI</div>
+              <div class="skill-item">Color Grading</div>
+              <div class="skill-item">Video Editing</div>
+            </div>
+
+            <div class="tabs">
+              <button type="button" class="tab-item active" data-target="#education"
+                >Education</button
+              >
+            </div>
+
+            <!-- Education -->
+            <div class="tab-content active" id="education">
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span class="date">2019-2020 </span>
+                  <h4
+                    >Secondary Education (10th)-
+                    <span>SSVM Gandhimarg</span></h4
+                  >
+                </div>
+                <div class="timeline-item">
+                  <span class="date">2020-2022 </span>
+                  <h4
+                    >Higher Secondary Education (12th)-
+                    <span>BIET Higher Secondary School</span></h4
+                  >
+                </div>
+                <div class="timeline-item">
+                  <span class="date">2022-2026 </span>
+                  <h4>Bachelor’s Degree in Computer Science & Engineering - <span>KMBB College of Engineering & Technology</span></h4>
+                </div>
+                <div class="timeline-item">
+                  <span class="date">2026 - Present </span>
+                  <h4
+                    >Data Science Intern-
+                    <span>ExcelR</span></h4
+                  >
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-cta">
+              <a
+                href="https://drive.google.com/file/d/12Sc0dmZIvKcvmrzkzeJ7heA868dEfAP2/view?usp=sharing"
+                class="skills-cta"
+                >My resume</a
+              >
+              <span>—</span>
+              <a href="../index.html#contact" class="exp-cta">Contact me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="../assets/js/app.js"></script>
+    <script>
+      const tabsContainer = document.querySelector(".tabs"),
+        moreAboutSection = document.querySelector(".more-about");
+
+      ////Select Tabs
+      tabsContainer.addEventListener("click", (e) => {
+        if (
+          e.target.classList.contains("tab-item") &&
+          !e.target.classList.contains("active")
+        ) {
+          tabsContainer.querySelector(".active").classList.remove("active");
+          e.target.classList.add("active");
+          const target = e.target.getAttribute("data-target");
+          moreAboutSection
+            .querySelector(".tab-content.active")
+            .classList.remove("active");
+          moreAboutSection.querySelector(target).classList.add("active");
+        }
+      });
+    </script>
+  </body>
+</html>

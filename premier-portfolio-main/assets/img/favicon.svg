@@ -1,0 +1,14 @@
+<svg width="70" height="60" viewBox="0 0 93 89" xmlns="http://www.w3.org/2000/svg">
+<path d="M66.8111 12.2471L85.8476 50.6104C88.6708 56.2998 86.2436 62.9784 80.4263 65.5275L41.8338 82.4387C36.0165 84.9878 29.0121 82.4422 26.189 76.7529L7.15241 38.3896C4.32926 32.7003 6.75647 26.0217 12.5737 23.4725L51.1662 6.56131C56.9835 4.01218 63.9879 6.55782 66.8111 12.2471Z" stroke="#78D5A9" stroke-width="3" fill="none"/>
+<rect width="63.0788" height="61.7372" rx="13"
+transform="matrix(0.716676 0.697406 -0.740533 0.67202 47.2654 1.50847)"
+fill="#241C3C"/>
+
+<text x="47" y="57"
+      text-anchor="middle"
+      font-size="50"
+      font-weight="700"
+      font-family="Edwardian Script ITC, Kunstler Script, Palace Script MT, cursive"
+      fill="#78D5A9"
+      transform="rotate(-12 47 45)">R</text>
+</svg>
